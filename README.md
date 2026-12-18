@@ -8,7 +8,7 @@
   <a href="https://github.com/februus268/Utelity-Releases/issues"><img alt="Góp ý" src="https://img.shields.io/github/issues/februus268/Utelity-Releases?style=flat-square&amp;label=G%C3%B3p%20%C3%BD"></a>
 </p>
 
-![Utelity trong cửa sổ phong cách macOS, với bộ lọc sự kiện và nút mở form đăng ký](images/social-preview.jpg)
+![Utelity v1.0.0 với giao diện tiếng Anh, bộ lọc sự kiện và nút mở form đăng ký](images/social-preview.jpg)
 
 Utelity là tiện ích Chrome và Edge giúp sinh viên HCM-UTE tìm sự kiện còn mở đăng ký mà không phải dò qua nhiều thông báo. Tiện ích lấy dữ liệu trực tiếp từ Youth HCMUTE, hiển thị hạn đăng ký và quyền lợi ngay trong popup, rồi đưa bạn đến form hoặc thông báo chính thức khi cần.
 
