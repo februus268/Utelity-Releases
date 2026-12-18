@@ -2,9 +2,7 @@
 
 ![Utelity trong cửa sổ phong cách macOS, với bộ lọc sự kiện và nút mở form đăng ký](images/social-preview.jpg)
 
-- **What** — Tiện ích Chrome và Edge để xem sự kiện HCM-UTE, hạn đăng ký và quyền lợi.
-- **How** — Utelity lấy dữ liệu trực tiếp từ Youth HCMUTE và mở form hoặc trang thông báo ngay từ popup.
-- **Why** — Tìm sự kiện còn mở đăng ký nhanh hơn, ngay trên thanh công cụ trình duyệt.
+Utelity là tiện ích Chrome và Edge giúp sinh viên HCM-UTE tìm sự kiện còn mở đăng ký mà không phải dò qua nhiều thông báo. Tiện ích lấy dữ liệu trực tiếp từ Youth HCMUTE, hiển thị hạn đăng ký và quyền lợi ngay trong popup, rồi đưa bạn đến form hoặc thông báo chính thức khi cần.
 
 ## Cài đặt
 
