@@ -1,8 +1,12 @@
-<h1 align="center">Utelity <code>|</code> Sự kiện HCM-UTE</h1>
+<h1 align="center">
+  <img src="images/title.svg" alt="Utelity | HCM-UTE Events" width="660">
+</h1>
 
-[![Tải Utelity](https://img.shields.io/github/v/release/februus268/Utelity-Releases?style=flat-square&logo=github&label=T%E1%BA%A3i%20Utelity)](https://github.com/februus268/Utelity-Releases/releases/latest)
-[![Extension Manifest V3](https://img.shields.io/badge/Extension-Manifest%20V3-0B57D0?style=flat-square)](https://github.com/februus268/Utelity/blob/main/extension/manifest.json)
-[![Góp ý](https://img.shields.io/github/issues/februus268/Utelity-Releases?style=flat-square&label=G%C3%B3p%20%C3%BD)](https://github.com/februus268/Utelity-Releases/issues)
+<p align="center">
+  <a href="https://github.com/februus268/Utelity-Releases/releases/latest"><img alt="Tải Utelity" src="https://img.shields.io/github/v/release/februus268/Utelity-Releases?style=flat-square&amp;logo=github&amp;label=T%E1%BA%A3i%20Utelity"></a>
+  <a href="https://github.com/februus268/Utelity/blob/main/extension/manifest.json"><img alt="Extension Manifest V3" src="https://img.shields.io/badge/Extension-Manifest%20V3-0B57D0?style=flat-square"></a>
+  <a href="https://github.com/februus268/Utelity-Releases/issues"><img alt="Góp ý" src="https://img.shields.io/github/issues/februus268/Utelity-Releases?style=flat-square&amp;label=G%C3%B3p%20%C3%BD"></a>
+</p>
 
 ![Utelity trong cửa sổ phong cách macOS, với bộ lọc sự kiện và nút mở form đăng ký](images/social-preview.jpg)
 
