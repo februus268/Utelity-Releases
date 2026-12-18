@@ -1,44 +1,14 @@
-<p align="center">
-  <img src="images/wordmark.png" width="180" alt="Logo Utelity">
-</p>
+<h1 align="center">Utelity <code>|</code> Sự kiện HCM-UTE</h1>
 
-<h1 align="center">Utelity</h1>
+![Utelity trong cửa sổ phong cách macOS, với bộ lọc sự kiện và nút mở form đăng ký](images/social-preview.jpg)
 
-<p align="center"><strong>Theo dõi sự kiện HCM-UTE ngay từ trình duyệt.</strong></p>
+- **What** — Tiện ích Chrome và Edge để xem sự kiện HCM-UTE, hạn đăng ký và quyền lợi.
+- **How** — Utelity lấy dữ liệu trực tiếp từ Youth HCMUTE và mở form hoặc trang thông báo ngay từ popup.
+- **Why** — Tìm sự kiện còn mở đăng ký nhanh hơn, ngay trên thanh công cụ trình duyệt.
 
-<p align="center">
-  Tìm hoạt động sắp diễn ra từ Youth HCMUTE, xem sự kiện nào còn mở đăng ký và truy cập thông báo, thể lệ hay biểu mẫu đăng ký từ một nơi.
-</p>
+## Cài đặt
 
-<p align="center">
-  <a href="https://github.com/februus268/Utelity-Releases/releases/latest"><strong>Tải Utelity 0.3.0</strong></a>
-  ·
-  <a href="#cài-utelity">Hướng dẫn cài đặt</a>
-</p>
-
-<p align="center"><img src="images/utelity-store-preview.webp" width="800" alt="Xem trước giao diện Utelity với danh sách sự kiện và hạn đăng ký"></p>
-
-## Cài Utelity
-
-1. [Tải Utelity 0.3.0 (.zip)](https://github.com/februus268/Utelity-Releases/releases/download/v0.3.0/Utelity-0.3.0.zip) rồi giải nén vào một thư mục bạn có thể giữ lại.
-2. Mở trang quản lý tiện ích. Trên Edge, nhập `edge://extensions` vào thanh địa chỉ. Trên Chrome, nhập `chrome://extensions`. Với trình duyệt Chromium khác, mở trang quản lý tiện ích và kiểm tra xem có nút **Load unpacked** hay không.
-3. Bật **Developer mode**, chọn **Load unpacked** rồi mở thư mục đã giải nén chứa `manifest.json`.
-4. Mở Utelity từ menu **Extensions** trên thanh công cụ. Bạn có thể ghim tiện ích để mở nhanh hơn.
-
-[Xem hướng dẫn cài đặt bằng ảnh động](images/chrome-install-guide.gif)
-
-[Xem bản phát hành mới nhất](https://github.com/februus268/Utelity-Releases/releases/latest)
-
-## Sử dụng
-
-- Chọn **Mở đăng ký** để tìm những hoạt động bạn còn có thể tham gia.
-- Mở **Đăng ký**, **Xem thể lệ** hoặc **Xem thông báo** khi sự kiện có liên kết tương ứng.
-- Bấm **Tải lại** để kiểm tra danh sách mới. Nếu Utelity đang hiển thị dữ liệu đã lưu, xem thời điểm tải thành công gần nhất.
-- Dùng nút **VI/EN** để đổi ngôn ngữ.
-- Ghim Utelity lên thanh công cụ để thấy huy hiệu đỏ báo số sự kiện mới chưa xem.
-
-Bản cài thủ công cần cập nhật thủ công. Khi có bản mới, tải ZIP mới, thay nội dung thư mục đã cài rồi bấm **Reload** trên trang quản lý tiện ích.
-
-## Góp ý
-
-Bạn gặp lỗi, thấy thiếu sự kiện hoặc có ý tưởng mới? [Gửi góp ý cho Utelity](https://github.com/februus268/Utelity-Releases/issues/new). Khi báo lỗi, hãy ghi tên trình duyệt, phiên bản Utelity và các bước gặp lỗi. Nếu thiếu hoặc sai sự kiện, hãy gửi kèm link thông báo gốc.
+1. Mở [bản phát hành mới nhất](https://github.com/februus268/Utelity-Releases/releases/latest), tải tệp **Utelity-….zip** trong **Assets** và giải nén.
+2. Mở `chrome://extensions` trên Chrome hoặc `edge://extensions` trên Edge.
+3. Bật **Developer mode**, chọn **Load unpacked**, rồi chọn thư mục chứa `manifest.json`.
+4. Mở Utelity từ menu **Extensions** và ghim tiện ích nếu muốn mở nhanh.
